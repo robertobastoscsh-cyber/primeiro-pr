@@ -4,8 +4,8 @@ Projeto de exemplo para aprender o fluxo de contribuição com Pull Requests.
 
 ## O que é um Pull Request?
 
-Um Pull Request (PR) é uma forma de propôr mudanças em um repositório.
-Você cria uma branch, faz alteraçoes, e pede para que sejam revisadas antes de entrar na branch principal.
+Um Pull Request (PR) é uma forma de propor mudanças em um repositório.
+Você cria uma branch, faz alterações, e pede para que sejam revisadas antes de entrar na branch principal.
 
 ## Como usar este projeto
 
@@ -22,6 +22,6 @@ primeiro-pr/
 └── calculadora.py
 ```
 
-## Licensa
+## Licença
 
 MIT
